@@ -1,0 +1,18 @@
+name: adfree_music
+description: A modern, ad-free music app demo using Deezer public API (search + preview playback).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  provider: ^6.1.2
+  just_audio: ^0.9.40
+  cached_network_image: ^3.4.1
+
+flutter:
+  uses-material-design: true
